@@ -1,0 +1,87 @@
+* ::after ::before{
+  box-sizing: border-box;
+  padding: 0; margin: 0;
+}
+:root{
+  --primary-color: #e4eced;
+  --secondary-color: white;
+  --special-color:green;
+  --message-color:#012162 ;
+  --new-color:linear-gradient(90deg, rgba(131,58,180,1) 0%, rgba(253,29,29,1) 50%, rgba(252,176,69,1) 100%);
+  --title-color:skyblue;
+}
+body{
+  margin: 0;
+  background: var(--primary-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1{
+  background-color: var(--title-color);
+  color: var(--special-color);
+  text-align: center;
+  font-family: cursive;
+}
+div.choices{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 10px 20px;
+}
+img{
+  width: 90px; height: auto;
+  padding: 20px; margin: auto;
+}
+button{
+  border-radius: 50%;
+  margin: 10px;
+  background: var(--secondary-color);
+  cursor: pointer;
+}
+button:hover {
+  background-color: skyblue;
+  border: 0;
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+div.score-board{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+
+}
+div.score{
+  width: 200px; height: auto;
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+p#user-score, p#com-score{
+  font-size: 60px;
+  color: blueviolet;
+  font-family: sans-serif;
+}
+div.message-container p{
+  width: 300px;
+  background: var(--message-color);
+  text-align: center;
+  padding: 10px; margin: auto;
+  border-radius: 30px;
+  color: var(--secondary-color);
+  font-weight: bold;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+@media (max-width: 600px) {
+  img {
+    width: 60px;
+  }
+  p#user-score, p#com-score {
+    font-size: 40px;
+  }
+  div.message-container p {
+    width: 200px;
+    font-size: 14px;
+  }
+}
